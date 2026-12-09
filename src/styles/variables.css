@@ -1,0 +1,149 @@
+/* ============================================================
+   A LITTLE UNIVERSE FOR YOU — Design Tokens
+   Central source of truth for color, typography, spacing,
+   motion, elevation and z-index.
+   ============================================================ */
+
+:root {
+  /* ---------- Color: Background ---------- */
+  --color-bg-midnight: #09090D;
+  --color-bg-charcoal: #101014;
+  --color-bg-elevated: #181820;
+  --color-bg-surface: #1F1F28;
+  --color-bg-overlay: rgba(9, 9, 13, 0.72);
+
+  /* ---------- Color: Accent (Romantic) ---------- */
+  --color-accent-dusty-rose: #C98798;
+  --color-accent-soft-blush: #E8B9C4;
+  --color-accent-burgundy: #702D46;
+  --color-accent-muted-pink: #A9677C;
+  --color-accent-rose-glow: rgba(201, 135, 152, 0.18);
+  --color-accent-lavender-haze: rgba(180, 160, 200, 0.12);
+
+  /* ---------- Color: Neutral ---------- */
+  --color-text-primary: #F5F0EE;
+  --color-text-secondary: #B5AFB4;
+  --color-text-muted: #77717A;
+  --color-text-inverse: #09090D;
+
+  /* ---------- Color: Border & Divider ---------- */
+  --color-border-subtle: rgba(245, 240, 238, 0.08);
+  --color-border-soft: rgba(245, 240, 238, 0.12);
+  --color-border-medium: rgba(245, 240, 238, 0.18);
+
+  /* ---------- Color: Semantic ---------- */
+  --color-success: #7CB89A;
+  --color-warning: #D4A574;
+  --color-error: #C97B7B;
+  --color-info: #8BA3C7;
+
+  /* ---------- Typography ---------- */
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Manrope", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.8rem + 0.3vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem);
+  --text-3xl: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem);
+  --text-4xl: clamp(2.25rem, 1.8rem + 1.8vw, 3rem);
+  --text-5xl: clamp(2.75rem, 2.2rem + 2.2vw, 3.75rem);
+  --text-hero: clamp(2.5rem, 2rem + 3vw, 4.5rem);
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --leading-loose: 1.8;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+
+  /* ---------- Spacing Scale ---------- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-full: 9999px;
+  --radius-pill: 9999px;
+
+  /* ---------- Shadows & Elevation ---------- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.45);
+  --shadow-glow-rose: 0 0 40px rgba(201, 135, 152, 0.15);
+  --shadow-glow-soft: 0 0 60px rgba(201, 135, 152, 0.08);
+
+  /* ---------- Blur ---------- */
+  --blur-sm: 8px;
+  --blur-md: 16px;
+  --blur-lg: 24px;
+  --blur-xl: 40px;
+
+  /* ---------- Motion ---------- */
+  --duration-instant: 80ms;
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+  --duration-cinematic: 900ms;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-soft: cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  /* ---------- Z-Index Layers ---------- */
+  --z-base: 0;
+  --z-elevated: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-max: 999;
+
+  /* ---------- Layout ---------- */
+  --container-max: 1280px;
+  --header-height: 4.5rem;
+  --capsule-height: 4rem;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0ms;
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+    --duration-slower: 0ms;
+    --duration-cinematic: 0ms;
+  }
+}
